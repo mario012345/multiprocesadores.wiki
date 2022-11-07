@@ -1,0 +1,3 @@
+Podemos ver en los tiempos de ejecución que mi computadora de escritorio se mantuvo a la delantera en la mayoría de pruebas. Esto se debe a que tiene un procesador con múltiples núcleos, mientras que el servidor sólo cuenta con uno.
+
+Se nota claramente la ventaja de usar programación concurrente para resolver este tipo de problemas, estoy seguro que la seguiré usando a lo largo de mi vida profesional.
